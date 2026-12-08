@@ -37,11 +37,14 @@ The supervisor likes the Shade Index homepage. He wants to see a version where G
 - The English page is English only. Thai copy belongs on the Thai version, reached through the ไทย / EN switch, not as lines under each heading.
 - Guo Jing is the main draw, but the top menu is only Products, Classes and About. He is reached through About and his story on the home page.
 - Next: a Products page (catalogue with filters) and mobile views of Home and Products.
+- A Liquid Glass variant was explored (page "Liquid Glass · Home", exports in `design/concept-liquid-glass/`). The team decided not to continue with glass: new pages follow the original style on Page 1.
 
 ## Still to confirm
 
 - Whether he will take part in Thai classes or events. Do not imply that he will.
 - The Thai product range and prices. The products page shows no prices.
+- Classes page: Thai class dates, venues, fees, teaching language, course list, which teachers will teach in Thailand, and whether Thai stylists can study at GL Salon in Hefei.
+- Teacher names were matched to photos by their order on the polanx.com homepage (ZiYu, CC, Ruishen, Awei, Zihao). Confirm before publishing.
 - Series assumed from packshots: teal oxidant pouch = Delicate Tone, white = Intense Color; pastel swatch book (146 shades) = Delicate Tone, blue (94) = Intense Color.
 
 ## Deliverables
@@ -50,3 +53,5 @@ The supervisor likes the Shade Index homepage. He wants to see a version where G
 - `home-desktop.png` and `review-notes.png` in `design/concept-shade-index-guo-jing/`.
 - Products page, desktop 1440 (page "Products · Desktop"): `products-desktop.png`.
 - Mobile 390 (page "Mobile · Home and Products"): `home-mobile.png`, `products-mobile.png`, `products-filters-mobile.png` (filter bottom sheet), `menu-mobile.png`. Mobile PNGs are exported at 2x.
+- Classes page, desktop 1440 (page "Classes · Desktop"): `classes-desktop.png`. Sections: hero, three ways to learn, course index (one pigment swatch per topic), teachers, route from China to Thailand (May 2025), register interest for Thailand.
+- Classes page, mobile 390 (page "Mobile · Home, Products and Classes"): `classes-mobile.png`, exported at 2x.
