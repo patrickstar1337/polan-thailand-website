@@ -1,0 +1,92 @@
+# OS and editor-local files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Credentials and local environment settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+.aws/
+.ssh/
+.npmrc
+.netrc
+.htpasswd
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+wp-config.php
+wp-config-local.php
+wp-config-*.php
+.wp-env.override.json
+
+# Local agent settings and runtime output; keep shared instructions and hooks
+.codex/config.toml
+.codex/config.local.*
+.codex/auth.json
+.codex/log/
+.codex/sessions/
+.impeccable/config.local.json
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/build/
+.impeccable/critique/snapshots/
+.impeccable/live/node_modules/
+.impeccable/live/*.log
+.agents/skills/impeccable/scripts/bin/
+
+# Temporary working files; final editable designs and PNG exports stay tracked
+*.tmp
+*.temp
+*.bak
+*.log
+tmp/
+temp/
+.cache/
+.tmp/
+coverage/
+
+# Future JavaScript/PHP dependencies and reproducible build output
+node_modules/
+vendor/
+.pnpm-store/
+.npm/
+.parcel-cache/
+.phpunit.cache/
+.phpunit.result.cache
+build/
+dist/
+# Package lockfiles, theme.json, templates, parts, patterns and assets are tracked.
+
+# Future local WordPress installations and writable site data
+/wordpress/
+/wp-admin/
+/wp-includes/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/backups/
+wp-content/ai1wm-backups/
+wp-content/updraft/
+/wp-content/plugins/
+wp-content/debug.log
+.wp-env/
+
+# Database exports and local backup archives
+*.sql
+*.sql.gz
+*.sql.bz2
+*.sqlite
+*.sqlite3
+*.wpress
