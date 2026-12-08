@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "open-pencil": {
+      "source": "open-pencil/open-pencil",
+      "sourceType": "github",
+      "skillPath": "skills/open-pencil/SKILL.md",
+      "computedHash": "d3f11269dcb81cce368a77f578bcc383ed9d385d8bb126ad501bd3048db11c9d"
+    }
+  }
+}

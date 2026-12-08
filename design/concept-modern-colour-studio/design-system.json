@@ -1,0 +1,51 @@
+{
+  "name": "POLAN — Colour Studio",
+  "status": "Provisional alternative for supervisor review",
+  "scope": "Editable OpenPencil concepts only; no website implementation",
+  "screens": ["Home", "Products", "Classes", "About Us"],
+  "viewports": {"desktop": 1440, "mobile": 390},
+  "additionalStates": ["Desktop menu", "Mobile menu", "Mobile category filter"],
+  "typography": {
+    "family": "Schibsted Grotesk",
+    "source": "Google Fonts",
+    "weights": [400, 500, 600],
+    "desktopDisplayMaximum": 96,
+    "mobileDisplayMaximum": 52
+  },
+  "palette": {
+    "ink": "#122329",
+    "white": "#FCFDFE",
+    "iceBlue": "#BCDDE8",
+    "paleBlue": "#EAF3F6",
+    "rule": "#C7D3D8",
+    "secondaryText": "#4D636D",
+    "textOnBlue": "#173D4C"
+  },
+  "mobileCatalogue": {
+    "columns": 2,
+    "outerMargin": 20,
+    "columnWidth": 168,
+    "columnGap": 14,
+    "rowStep": 268,
+    "imageHeight": 172,
+    "productCountShown": 6,
+    "pageHeight": 1270,
+    "previousPageHeight": 3090,
+    "approach": "Compact title, visible category shortcuts, full category panel; larger imagery belongs on product details. The grid remains vertically browsable rather than hiding the catalogue in a carousel."
+  },
+  "research": [
+    {"url": "https://theouai.co.uk/collections/all", "use": "Product discovery controls; Filter, Sort and Load More. Desktop presentation visually reviewed in Chrome."},
+    {"url": "https://baymard.com/research-articles/number-of-items-loaded-by-default", "use": "Mobile browsing density and scanning tradeoffs; two-column mobile examples."},
+    {"url": "https://www.kerastase-usa.com/collections", "use": "Professional haircare collection architecture; text inspection only."},
+    {"url": "https://www.aesop.com/", "use": "Category architecture; text inspection only."}
+  ],
+  "assetPolicy": "POLAN logo, previously collected product photography, team portraits and education archive imagery are retained as brand assets. The China website was not consulted as a visual design reference for this direction.",
+  "assumptions": [
+    "English copy is provisional.",
+    "Thailand product availability remains unconfirmed.",
+    "Class topics are illustrative; dates, venues, enrolment and fees have not been invented.",
+    "Professional team profiles do not imply confirmed Thailand staffing.",
+    "Low-resolution archive photography should be replaced by publication-ready originals before production.",
+    "Controls and menu states are editable visual mockups, not an implemented website."
+  ]
+}
