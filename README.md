@@ -20,11 +20,11 @@ Use verified POLAN content. Thailand product availability, local contact informa
 
 | Concept | Editable document | Overview | Page exports |
 | --- | --- | --- | --- |
-| A · Luxury Editorial | [OpenPencil document](design/polan-a-website.fig) | [Overview PNG](design/concept-a/00-overview.png) | [Concept A](design/concept-a/) |
-| B · Modern Minimalist | [OpenPencil document](design/polan-b-website.fig) | [Overview PNG](design/concept-b/00-overview.png) | [Concept B](design/concept-b/) |
-| C · Bold & Expressive | [OpenPencil document](design/polan-c-website.fig) | [Overview PNG](design/concept-c/00-overview.png) | [Concept C](design/concept-c/) |
+| A · Luxury Editorial | [OpenPencil document](design/old/polan-a-website.fig) | [Overview PNG](design/old/concept-a/00-overview.png) | [Concept A](design/old/concept-a/) |
+| B · Modern Minimalist | [OpenPencil document](design/old/polan-b-website.fig) | [Overview PNG](design/old/concept-b/00-overview.png) | [Concept B](design/old/concept-b/) |
+| C · Bold & Expressive | [OpenPencil document](design/old/polan-c-website.fig) | [Overview PNG](design/old/concept-c/00-overview.png) | [Concept C](design/old/concept-c/) |
 
-Each expanded document contains the homepage, products catalogue, product detail, About, Contact, Education / Academy, Journal / News, and a collection overview. Education and Journal are provisional sections. The original standalone homepage files are also retained in `design/`.
+Each expanded document contains the homepage, products catalogue, product detail, About, Contact, Education / Academy, Journal / News, and a collection overview. Education and Journal are provisional sections. The original standalone homepage files are also retained in `design/old/`.
 
 Open the `.fig` documents in OpenPencil to edit their layers. The PNG files provide review copies. There is currently no website build or local WordPress setup to run.
 
