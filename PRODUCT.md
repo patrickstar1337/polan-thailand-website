@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-The intended implementation is a WordPress block theme with Gutenberg so non-technical employees can update content after the internship ends. The stack is provisional pending supervisor review.
+A custom WordPress block theme with Gutenberg, so non-technical employees can update content after the internship ends, plus a small custom plugin for POLAN business functionality such as product management. Local development uses WordPress Studio. Whether products are a catalogue or a store with checkout is still to be confirmed.
 
 ## Users
 
@@ -24,7 +24,7 @@ The intended identity is an authentic, contemporary professional hair and beauty
 
 ## Operating Context
 
-The internship team is preparing preliminary visual concepts for supervisor review. The current phase is concept exploration only. Implementation of the website is deferred. All unconfirmed requirements remain provisional.
+Visual exploration is complete. The internship team is now implementing the website from the Shade Index · Guo Jing mockups (`design/polan-shade-index-guo-jing.fig`). Requirements the supervisor has not confirmed remain provisional.
 
 ## Capabilities and Constraints
 

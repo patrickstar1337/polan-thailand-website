@@ -84,7 +84,15 @@ wp-content/updraft/
 wp-content/debug.log
 .wp-env/
 
-# Database exports and local backup archives
+# WordPress Studio keeps the local site in ~/Studio/<site>, outside this repository.
+# These rules are a safety net if a site folder, database or backup is ever copied in.
+wp-content/database/
+.ht.sqlite
+STUDIO.md
+
+# Database exports and local backup archives (including `studio export` output)
+*.zip
+*.tar.gz
 *.sql
 *.sql.gz
 *.sql.bz2

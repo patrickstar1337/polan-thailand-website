@@ -1,0 +1,77 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1280px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{ "slug": "paper", "name": "Paper", "color": "#F3F2EE" },
+				{ "slug": "ink", "name": "Ink", "color": "#16110F" },
+				{ "slug": "mute", "name": "Muted text", "color": "#5E5753" },
+				{ "slug": "rule", "name": "Rule", "color": "#D8D4CD" },
+				{ "slug": "navy", "name": "Navy", "color": "#232A47" },
+				{ "slug": "lavender", "name": "Lavender", "color": "#C5CADB" },
+				{ "slug": "butter", "name": "Butter", "color": "#E4CA8D" },
+				{ "slug": "white", "name": "White", "color": "#FFFFFF" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"slug": "system-sans",
+					"name": "System sans (temporary)",
+					"fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Noto Sans Thai\", sans-serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--paper)",
+			"text": "var(--wp--preset--color--ink)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--system-sans)",
+			"fontSize": "17px",
+			"lineHeight": "1.55"
+		},
+		"spacing": {
+			"padding": {
+				"left": "clamp(20px, 5.5vw, 80px)",
+				"right": "clamp(20px, 5.5vw, 80px)"
+			}
+		},
+		"elements": {
+			"heading": {
+				"typography": { "fontWeight": "500", "lineHeight": "1.05" }
+			},
+			"link": {
+				"color": { "text": "var(--wp--preset--color--ink)" }
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--ink)",
+					"text": "var(--wp--preset--color--paper)"
+				},
+				"border": { "radius": "26px" },
+				"spacing": { "padding": { "top": "14px", "bottom": "14px", "left": "24px", "right": "24px" } }
+			}
+		},
+		"blocks": {
+			"core/image": {
+				"border": { "radius": "4px" }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Header", "area": "header" },
+		{ "name": "footer", "title": "Footer", "area": "footer" }
+	]
+}

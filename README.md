@@ -1,12 +1,29 @@
 # POLAN Thailand
 
-Preliminary website design exploration for POLAN Thailand, prepared during a two-week collaborative internship for supervisor review.
+The POLAN Thailand website, built during a two-week collaborative internship: design mockups, then a WordPress block theme.
 
 ## Current phase
 
-Three visual concepts have been explored as editable OpenPencil desktop mockups at 1440px width. Requirements and target audiences remain provisional pending supervisor feedback. Website implementation is deferred.
+Visual exploration is complete and the website is being implemented. Phase 1 has set up local WordPress development and proved the editing workflow:
 
-The intended implementation is a WordPress block theme with Gutenberg so non-technical employees can maintain the content after the internship.
+- a minimal custom block theme
+- the theme linked into WordPress Studio
+- a Gutenberg proof-of-concept page
+
+The full website is not built yet. Requirements and target audiences remain provisional pending supervisor feedback.
+
+The site is a WordPress block theme edited with Gutenberg, so non-technical employees can maintain the content after the internship.
+
+## Repository layout
+
+| Folder | Contents |
+| --- | --- |
+| `design/` | OpenPencil documents, PNG exports and design assets. Earlier concepts are in `design/old/`. |
+| `theme/` | The custom WordPress block theme, `polan-thailand`. |
+| `plugin/` | Reserved for POLAN business functionality such as product management. Not implemented yet. |
+| `docs/` | Development, deployment and staff handover documentation. |
+
+WordPress itself, the local database, uploads and credentials live in the WordPress Studio site folder, outside this repository.
 
 ## Project context
 
@@ -26,7 +43,83 @@ Use verified POLAN content. Thailand product availability, local contact informa
 
 Each expanded document contains the homepage, products catalogue, product detail, About, Contact, Education / Academy, Journal / News, and a collection overview. Education and Journal are provisional sections. The original standalone homepage files are also retained in `design/old/`.
 
-Open the `.fig` documents in OpenPencil to edit their layers. The PNG files provide review copies. There is currently no website build or local WordPress setup to run.
+Open the `.fig` documents in OpenPencil to edit their layers. The PNG files provide review copies.
+
+The current direction is Shade Index · Guo Jing. Its editable document is [design/polan-shade-index-guo-jing.fig](design/polan-shade-index-guo-jing.fig). It has one page each for Home, Products and Classes, with desktop and mobile frames side by side. Its exports and brief are in [design/concept-shade-index-guo-jing/](design/concept-shade-index-guo-jing/).
+
+## Local WordPress development
+
+The local site runs in [WordPress Studio](https://developer.wordpress.com/studio/). The theme source stays in this repository. A symbolic link in the Studio site points WordPress at it, so files edited in VS Code are the files WordPress runs. There is no build step: refresh the browser to see a change.
+
+```text
+~/Studio/polan-thailand/                      WordPress Studio site (not in Git)
+└── wp-content/
+    ├── database/.ht.sqlite                   local database (SQLite)
+    ├── uploads/                              Media Library files
+    └── themes/polan-thailand  ──symlink──>   <this repo>/theme
+```
+
+### First-time setup (each developer)
+
+1. Install WordPress Studio and create a site. These steps assume the site is named `polan-thailand`, at `~/Studio/polan-thailand`.
+2. Optional: in Studio, open **Settings → Studio CLI for terminal** and turn it on, so that `studio` works in a new terminal. Without it, call the bundled script directly:
+
+   ```sh
+   alias studio=/Applications/Studio.app/Contents/Resources/bin/studio-cli.sh
+   ```
+
+3. Link the theme into the site. Use the full path to your copy of this repository.
+
+   ```sh
+   ln -s "$PWD/theme" ~/Studio/polan-thailand/wp-content/themes/polan-thailand
+   ```
+
+4. Activate the theme, either in **Appearance → Themes** or by running:
+
+   ```sh
+   cd ~/Studio/polan-thailand
+   studio wp theme activate polan-thailand
+   ```
+
+`studio status` shows the site URL and the admin login. Do not copy the login into this repository.
+
+### Day-to-day workflow
+
+- **Theme design and structure:** edit `theme/` in VS Code, refresh the browser, then commit.
+- **Page content:** staff edit text, images and buttons in **Pages** with the block editor. Content is stored in the database, not in Git.
+- **WP-CLI:** run commands from the site folder as `studio wp …`, for example `studio wp theme list`.
+
+### What the theme files do
+
+| File | Purpose |
+| --- | --- |
+| `theme/style.css` | Theme header: name, version and text domain `polan-thailand`. `Update URI: false` stops WordPress from replacing it with a same-named theme from WordPress.org. Holds no styles. |
+| `theme/theme.json` | Design tokens and editor settings: colour palette, type, layout widths, spacing and button style. Both the site and the editor use it, and staff can only pick from these presets. |
+| `theme/templates/index.html` | Fallback template for any view without a more specific template, such as a blog list or archives. Required for a valid block theme. |
+| `theme/templates/page.html` | Template for single pages: header, the page's block content, footer. |
+| `theme/parts/header.html`, `theme/parts/footer.html` | Template parts shared by every template. |
+
+Templates and parts are block markup, which is the same HTML comments the editor saves.
+
+### Site Editor overrides
+
+If anyone edits a template or part in **Appearance → Editor**, WordPress saves a copy in the database. That copy then takes priority over the file in `theme/`, so later edits to the file will not show.
+
+Before relying on file changes, open the template in the Site Editor and choose **Reset**. Template overrides are listed in **Appearance → Editor → Templates**. A template-part copy can also be removed with:
+
+```sh
+studio wp post delete <id> --force
+```
+
+Find its id with:
+
+```sh
+studio wp post list --post_type=wp_template_part
+```
+
+### Sharing data between developers
+
+Git carries code only. To share content, use a Studio export such as `studio export polan.zip`, or Studio's site sync. Keep exports out of the repository: `.gitignore` excludes `*.zip`, `*.sql` and SQLite files.
 
 ## Design workflow and tooling
 

@@ -37,7 +37,7 @@ The supervisor likes the Shade Index homepage. He wants to see a version where G
 - The English page is English only. Thai copy belongs on the Thai version, reached through the ไทย / EN switch, not as lines under each heading.
 - Guo Jing is the main draw, but the top menu is only Products, Classes and About. He is reached through About and his story on the home page.
 - Next: a Products page (catalogue with filters) and mobile views of Home and Products.
-- A Liquid Glass variant was explored (page "Liquid Glass · Home", exports in `design/concept-liquid-glass/`). The team decided not to continue with glass: new pages follow the original style on Page 1.
+- A Liquid Glass variant was explored (page "Archive · Liquid Glass (not used)", exports in `design/concept-liquid-glass/`). The team decided not to continue with glass: new pages follow the original style on the Home page.
 
 ## Still to confirm
 
@@ -49,9 +49,9 @@ The supervisor likes the Shade Index homepage. He wants to see a version where G
 
 ## Deliverables
 
-- An editable homepage at 1440 px in the copy, with a review-notes board next to it.
-- `home-desktop.png` and `review-notes.png` in `design/concept-shade-index-guo-jing/`.
-- Products page, desktop 1440 (page "Products · Desktop"): `products-desktop.png`.
-- Mobile 390 (page "Mobile · Home and Products"): `home-mobile.png`, `products-mobile.png`, `products-filters-mobile.png` (filter bottom sheet), `menu-mobile.png`. Mobile PNGs are exported at 2x.
-- Classes page, desktop 1440 (page "Classes · Desktop"): `classes-desktop.png`. Sections: hero, three ways to learn, course index (one pigment swatch per topic), teachers, route from China to Thailand (May 2025), register interest for Thailand.
-- Classes page, mobile 390 (page "Mobile · Home, Products and Classes"): `classes-mobile.png`, exported at 2x.
+In the file `design/polan-shade-index-guo-jing.fig`, each website page has its own page. The desktop 1440 frame sits on the left and the mobile 390 frames sit beside it. Mobile PNGs are exported at 2x.
+
+- **Home:** desktop, mobile, mobile menu (open), and the review-notes board. Exports: `home-desktop.png`, `home-mobile.png`, `menu-mobile.png`, `review-notes.png`.
+- **Products:** desktop, mobile, and mobile filter sheet. Exports: `products-desktop.png`, `products-mobile.png`, `products-filters-mobile.png`.
+- **Classes:** desktop and mobile. Exports: `classes-desktop.png`, `classes-mobile.png`. Sections: hero, three ways to learn, course index (one pigment swatch per topic), teachers, route from China to Thailand (May 2025), register interest for Thailand.
+- **Archive · Liquid Glass (not used):** the glass Home, desktop and mobile first screen, kept for reference only.
