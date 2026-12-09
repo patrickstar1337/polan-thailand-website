@@ -54,4 +54,6 @@ In the file `design/polan-shade-index-guo-jing.fig`, each website page has its o
 - **Home:** desktop, mobile, mobile menu (open), and the review-notes board. Exports: `home-desktop.png`, `home-mobile.png`, `menu-mobile.png`, `review-notes.png`.
 - **Products:** desktop, mobile, and mobile filter sheet. Exports: `products-desktop.png`, `products-mobile.png`, `products-filters-mobile.png`.
 - **Classes:** desktop and mobile. Exports: `classes-desktop.png`, `classes-mobile.png`. Sections: hero, three ways to learn, course index (one pigment swatch per topic), teachers, route from China to Thailand (May 2025), register interest for Thailand.
+- **About Us (provisional):** desktop and mobile. Exports: `about-desktop.png`, `about-mobile.png`. Covers Guo Jing’s story, GL Salon, product categories and provisional Thailand contact details.
+- **Product detail (provisional):** desktop and mobile. Exports: `product-detail-desktop.png`, `product-detail-mobile.png`. Uses foam hair dye mousse to show product imagery, shades, specifications and related products.
 - **Archive · Liquid Glass (not used):** the glass Home, desktop and mobile first screen, kept for reference only.

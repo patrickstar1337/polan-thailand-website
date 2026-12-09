@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/product-tags",
+	"title": "Product tags",
+	"category": "polan",
+	"icon": "tag",
+	"description": "The current product's category, series and format, linking to the filtered catalogue.",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"render": "file:./render.php"
+}

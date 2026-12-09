@@ -1,9 +1,7 @@
-# POLAN plugin (reserved)
+# POLAN Thailand Core
 
-This folder is reserved for a small custom WordPress plugin that will hold POLAN-specific business functionality, kept separate from the theme so the content survives a theme change. Likely contents:
+This plugin provides the `polan_product` post type, product taxonomies, registered fields, dynamic Gutenberg catalogue and product blocks, and temporary action messages.
 
-- a `product` custom post type
-- product category taxonomies
-- registered product metadata
+The catalogue queries published WordPress products. The Products page owns `/products/`. Individual products use `/products/<slug>/`.
 
-Nothing is implemented yet. Whether the site is a product catalogue or a store is still unresolved, so do not add WooCommerce or checkout code until that is confirmed.
+See the [development guide](../docs/development.md) for Studio setup, seeding and translation templates. See the [staff guide](../docs/staff-guide.md) for catalogue editing.

@@ -1,0 +1,61 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/product-feature",
+	"title": "Product feature",
+	"category": "polan",
+	"icon": "columns",
+	"description": "A step of the colour service with a few chosen products, read from Products.",
+	"attributes": {
+		"step": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"note": {
+			"type": "string",
+			"default": ""
+		},
+		"products": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "string"
+			}
+		},
+		"imageProduct": {
+			"type": "string",
+			"default": ""
+		},
+		"display": {
+			"type": "string",
+			"enum": [
+				"list",
+				"options"
+			],
+			"default": "list"
+		},
+		"detail": {
+			"type": "string",
+			"enum": [
+				"summary",
+				"size",
+				"term"
+			],
+			"default": "summary"
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/interest-form",
+	"title": "Class interest form (not active yet)",
+	"category": "polan",
+	"icon": "feedback",
+	"description": "The register-interest form for classes in Thailand. Online registration is not set up yet: the button explains that nothing is sent.",
+	"attributes": {
+		"topics": {
+			"type": "string",
+			"default": "Bleaching and lightening\nHighlights and balayage\nCommercial colour mixing\nSubtle trend colours\nStage demonstrations"
+		},
+		"buttonLabel": {
+			"type": "string",
+			"default": "Register interest"
+		},
+		"notice": {
+			"type": "string",
+			"default": "Online registration is not open yet. Pressing the button explains what happens next; nothing is sent."
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"render": "file:./render.php"
+}

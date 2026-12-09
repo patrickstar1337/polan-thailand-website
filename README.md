@@ -4,15 +4,9 @@ The POLAN Thailand website, built during a two-week collaborative internship: de
 
 ## Current phase
 
-Visual exploration is complete and the website is being implemented. Phase 1 has set up local WordPress development and proved the editing workflow:
+The local WordPress build implements Shade Index · Guo Jing across Home, Products and Classes, with provisional About and product detail pages. Staff manage the catalogue and page content in WordPress. Thailand product availability, classes and enquiry channels remain provisional.
 
-- a minimal custom block theme
-- the theme linked into WordPress Studio
-- a Gutenberg proof-of-concept page
-
-The full website is not built yet. Requirements and target audiences remain provisional pending supervisor feedback.
-
-The site is a WordPress block theme edited with Gutenberg, so non-technical employees can maintain the content after the internship.
+Open the [local preview](http://localhost:8881/) when Studio is running. See the [development guide](docs/development.md) and [staff guide](docs/staff-guide.md).
 
 ## Repository layout
 
@@ -20,7 +14,7 @@ The site is a WordPress block theme edited with Gutenberg, so non-technical empl
 | --- | --- |
 | `design/` | OpenPencil documents, PNG exports and design assets. Earlier concepts are in `design/old/`. |
 | `theme/` | The custom WordPress block theme, `polan-thailand`. |
-| `plugin/` | Reserved for POLAN business functionality such as product management. Not implemented yet. |
+| `plugin/` | POLAN Thailand Core, which provides product management, catalogue blocks and temporary actions. |
 | `docs/` | Development, deployment and staff handover documentation. |
 
 WordPress itself, the local database, uploads and credentials live in the WordPress Studio site folder, outside this repository.
@@ -45,7 +39,7 @@ Each expanded document contains the homepage, products catalogue, product detail
 
 Open the `.fig` documents in OpenPencil to edit their layers. The PNG files provide review copies.
 
-The current direction is Shade Index · Guo Jing. Its editable document is [design/polan-shade-index-guo-jing.fig](design/polan-shade-index-guo-jing.fig). It has one page each for Home, Products and Classes, with desktop and mobile frames side by side. Its exports and brief are in [design/concept-shade-index-guo-jing/](design/concept-shade-index-guo-jing/).
+The current direction is Shade Index · Guo Jing. The [editable document](design/polan-shade-index-guo-jing.fig), [exports and brief](design/concept-shade-index-guo-jing/) cover Home, Products and Classes plus the provisional About and product detail designs.
 
 ## Local WordPress development
 
@@ -56,7 +50,8 @@ The local site runs in [WordPress Studio](https://developer.wordpress.com/studio
 └── wp-content/
     ├── database/.ht.sqlite                   local database (SQLite)
     ├── uploads/                              Media Library files
-    └── themes/polan-thailand  ──symlink──>   <this repo>/theme
+    ├── themes/polan-thailand  ──symlink──>   <this repo>/theme
+    └── plugins/polan-thailand-core ──────>   <this repo>/plugin
 ```
 
 ### First-time setup (each developer)
@@ -68,17 +63,20 @@ The local site runs in [WordPress Studio](https://developer.wordpress.com/studio
    alias studio=/Applications/Studio.app/Contents/Resources/bin/studio-cli.sh
    ```
 
-3. Link the theme into the site. Use the full path to your copy of this repository.
+3. Link the theme and plugin into the site. Run this from your copy of the repository.
 
    ```sh
    ln -s "$PWD/theme" ~/Studio/polan-thailand/wp-content/themes/polan-thailand
+   ln -s "$PWD/plugin" ~/Studio/polan-thailand/wp-content/plugins/polan-thailand-core
    ```
 
-4. Activate the theme, either in **Appearance → Themes** or by running:
+4. Activate the theme and plugin and seed the local review content.
 
    ```sh
    cd ~/Studio/polan-thailand
    studio wp theme activate polan-thailand
+   studio wp plugin activate polan-thailand-core
+   studio wp polan seed
    ```
 
 `studio status` shows the site URL and the admin login. Do not copy the login into this repository.

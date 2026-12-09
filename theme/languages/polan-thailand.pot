@@ -1,0 +1,631 @@
+# Copyright (C) 2026 POLAN Thailand internship team
+# This file is distributed under the Proprietary.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T03:08:49+00:00\n"
+"Project-Id-Version: POLAN Thailand 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/theme\n"
+"X-Domain: polan-thailand\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "POLAN Thailand"
+msgstr ""
+
+#. Description of the theme
+#: style.css:3
+msgid "Block theme for the POLAN Thailand website. Content is edited in Gutenberg; business data such as products lives in the separate POLAN plugin."
+msgstr ""
+
+#. Author of the theme
+#: style.css:8
+msgid "POLAN Thailand internship team"
+msgstr ""
+
+#: functions.php:62
+msgid "With arrow"
+msgstr ""
+
+#: functions.php:63
+msgid "Outline with arrow"
+msgstr ""
+
+#: functions.php:64
+msgid "Light with arrow"
+msgstr ""
+
+#: functions.php:65
+msgid "Butter with arrow"
+msgstr ""
+
+#: functions.php:68
+msgid "To confirm tag"
+msgstr ""
+
+#: functions.php:69
+msgid "Link with arrow"
+msgstr ""
+
+#: functions.php:70
+msgid "Intro text"
+msgstr ""
+
+#: functions.php:71
+msgid "Small muted text"
+msgstr ""
+
+#: functions.php:74
+msgid "Pills"
+msgstr ""
+
+#: functions.php:75
+msgid "To confirm tags"
+msgstr ""
+
+#: functions.php:76
+msgid "Plain links"
+msgstr ""
+
+#: functions.php:79
+msgid "Small label"
+msgstr ""
+
+#: functions.php:100
+msgid "POLAN · Whole pages"
+msgstr ""
+
+#: functions.php:101
+msgid "POLAN · Sections"
+msgstr ""
+
+#: patterns/about-contact.php:3
+msgctxt "Pattern title"
+msgid "About · Contact"
+msgstr ""
+
+#: patterns/about-contact.php:6
+msgctxt "Pattern description"
+msgid "Contact channels for Thailand, all still to confirm."
+msgstr ""
+
+#: patterns/about-founder.php:3
+msgctxt "Pattern title"
+msgid "About · Guo Jing"
+msgstr ""
+
+#: patterns/about-founder.php:6
+msgctxt "Pattern description"
+msgid "Guo Jing's portrait, story, quote and timeline."
+msgstr ""
+
+#: patterns/about-heading.php:3
+msgctxt "Pattern title"
+msgid "About · Page heading"
+msgstr ""
+
+#: patterns/about-heading.php:6
+msgctxt "Pattern description"
+msgid "Page title and intro beside it, then a wide photo."
+msgstr ""
+
+#: patterns/about-range.php:3
+msgctxt "Pattern title"
+msgid "About · What POLAN makes"
+msgstr ""
+
+#: patterns/about-range.php:6
+msgctxt "Pattern description"
+msgid "The five product categories, each linking to its tab in Products."
+msgstr ""
+
+#: patterns/about-salon.php:3
+msgctxt "Pattern title"
+msgid "About · GL Salon"
+msgstr ""
+
+#: patterns/about-salon.php:6
+msgctxt "Pattern description"
+msgid "POLAN's technical base, with two facts and a photo."
+msgstr ""
+
+#: patterns/classes-courses.php:3
+msgctxt "Pattern title"
+msgid "Classes · What the courses cover"
+msgstr ""
+
+#: patterns/classes-courses.php:6
+msgctxt "Pattern description"
+msgid "The course topics, each with a colour swatch and its teachers."
+msgstr ""
+
+#: patterns/classes-formats.php:3
+msgctxt "Pattern title"
+msgid "Classes · Three ways to learn"
+msgstr ""
+
+#: patterns/classes-formats.php:6
+msgctxt "Pattern description"
+msgid "Courses, stage demonstrations and further study in China, each with a photo."
+msgstr ""
+
+#: patterns/classes-hero.php:3
+msgctxt "Pattern title"
+msgid "Classes · Hero"
+msgstr ""
+
+#: patterns/classes-hero.php:6
+msgctxt "Pattern description"
+msgid "Navy page heading with a stage photo and the register-interest button."
+msgstr ""
+
+#: patterns/classes-register.php:3
+msgctxt "Pattern title"
+msgid "Classes · Register interest"
+msgstr ""
+
+#: patterns/classes-register.php:6
+msgctxt "Pattern description"
+msgid "Butter section with what is still to confirm and the class interest form (not active yet)."
+msgstr ""
+
+#: patterns/classes-route.php:3
+msgctxt "Pattern title"
+msgid "Classes · From China to Thailand"
+msgstr ""
+
+#: patterns/classes-route.php:6
+msgctxt "Pattern description"
+msgid "Where Guo Jing has taught, ending with his first stage demonstration in Thailand."
+msgstr ""
+
+#: patterns/classes-teachers.php:3
+msgctxt "Pattern title"
+msgid "Classes · Teachers"
+msgstr ""
+
+#: patterns/classes-teachers.php:6
+msgctxt "Pattern description"
+msgid "Guo Jing and the POLAN technical team, with a card about Thai teachers still to confirm."
+msgstr ""
+
+#: patterns/footer.php:3
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:8
+msgctxt "Pattern description"
+msgid "Brand line, language switch, link columns and legal line."
+msgstr ""
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php:8
+msgctxt "Pattern description"
+msgid "Logo, main menu, language switch and salon enquiries. On phones the menu opens full screen."
+msgstr ""
+
+#: patterns/home-colour-service.php:3
+msgctxt "Pattern title"
+msgid "Home · The colour service"
+msgstr ""
+
+#: patterns/home-colour-service.php:6
+msgctxt "Pattern description"
+msgid "Four steps (lighten, colour, develop, care) with products read from Products."
+msgstr ""
+
+#: patterns/home-education.php:3
+msgctxt "Pattern title"
+msgid "Home · Classes"
+msgstr ""
+
+#: patterns/home-education.php:6
+msgctxt "Pattern description"
+msgid "Navy section with class photos, the places POLAN has taught and a link to Thai classes."
+msgstr ""
+
+#: patterns/home-hero.php:3
+msgctxt "Pattern title"
+msgid "Home · Hero"
+msgstr ""
+
+#: patterns/home-hero.php:6
+msgctxt "Pattern description"
+msgid "Headline, intro, two entry cards and the founder photo pair."
+msgstr ""
+
+#: patterns/home-mousse.php:3
+msgctxt "Pattern title"
+msgid "Home · Foam mousse shades"
+msgstr ""
+
+#: patterns/home-mousse.php:6
+msgctxt "Pattern description"
+msgid "The six mousse shades as colour fields, read from the product."
+msgstr ""
+
+#: patterns/home-story.php:3
+msgctxt "Pattern title"
+msgid "Home · Guo Jing story"
+msgstr ""
+
+#: patterns/home-story.php:6
+msgctxt "Pattern description"
+msgid "Stage photo, heading, quote and the four-year timeline."
+msgstr ""
+
+#: patterns/home-thailand.php:3
+msgctxt "Pattern title"
+msgid "Home · Work with POLAN in Thailand"
+msgstr ""
+
+#: patterns/home-thailand.php:6
+msgctxt "Pattern description"
+msgid "Enquiry routes for salons, stylists and distributors, and contact channels still to confirm."
+msgstr ""
+
+#: patterns/journal-list.php:3
+msgctxt "Pattern title"
+msgid "Journal posts"
+msgstr ""
+
+#: patterns/journal-list.php:6
+msgctxt "Pattern description"
+msgid "Grid of journal posts with an honest empty state."
+msgstr ""
+
+#: patterns/not-found.php:3
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:6
+msgctxt "Pattern description"
+msgid "Message and links shown when an address does not exist."
+msgstr ""
+
+#: patterns/page-about.php:3
+msgctxt "Pattern title"
+msgid "About page"
+msgstr ""
+
+#: patterns/page-about.php:8
+msgctxt "Pattern description"
+msgid "The About page: heading, Guo Jing, GL Salon, what POLAN makes and contact."
+msgstr ""
+
+#: patterns/page-classes.php:3
+msgctxt "Pattern title"
+msgid "Classes page"
+msgstr ""
+
+#: patterns/page-classes.php:8
+msgctxt "Pattern description"
+msgid "The classes page: hero, formats, course topics, teachers, route and register interest."
+msgstr ""
+
+#: patterns/page-home.php:3
+msgctxt "Pattern title"
+msgid "Home page"
+msgstr ""
+
+#: patterns/page-home.php:8
+msgctxt "Pattern description"
+msgid "The whole home page: hero, Guo Jing, the colour service, classes, mousse shades and working with POLAN in Thailand."
+msgstr ""
+
+#: patterns/page-products.php:3
+msgctxt "Pattern title"
+msgid "Products page"
+msgstr ""
+
+#: patterns/page-products.php:8
+msgctxt "Pattern description"
+msgid "The product catalogue page: heading, search, tabs, filters, grid and the salon supply band."
+msgstr ""
+
+#: patterns/places.php:3
+msgctxt "Pattern title"
+msgid "Where POLAN has taught"
+msgstr ""
+
+#: patterns/places.php:6
+msgctxt "Pattern description"
+msgid "A row of country pills, with Thailand highlighted."
+msgstr ""
+
+#: patterns/product-actions.php:3
+msgctxt "Pattern title"
+msgid "Product page buttons"
+msgstr ""
+
+#: patterns/product-actions.php:6
+msgctxt "Pattern description"
+msgid "Salon supply and class buttons on product pages."
+msgstr ""
+
+#: patterns/products-catalogue.php:3
+msgctxt "Pattern title"
+msgid "Products · Catalogue"
+msgstr ""
+
+#: patterns/products-catalogue.php:6
+msgctxt "Pattern description"
+msgid "Category tabs, filters and the product grid, read from Products, with a promo card for classes."
+msgstr ""
+
+#: patterns/products-heading.php:3
+msgctxt "Pattern title"
+msgid "Products · Page heading"
+msgstr ""
+
+#: patterns/products-heading.php:6
+msgctxt "Pattern description"
+msgid "Page title, intro and the product search box."
+msgstr ""
+
+#: patterns/salon-supply.php:3
+msgctxt "Pattern title"
+msgid "Salon supply band"
+msgstr ""
+
+#: patterns/salon-supply.php:6
+msgctxt "Pattern description"
+msgid "Butter band asking salons in Thailand to enquire about supply."
+msgstr ""
+
+#: patterns/timeline.php:3
+msgctxt "Pattern title"
+msgid "Guo Jing timeline"
+msgstr ""
+
+#: patterns/timeline.php:6
+msgctxt "Pattern description"
+msgid "Four years from Guo Jing's career, in a row."
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Body text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rule"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Navy"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Lavender"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Butter"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text on butter"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rust (to confirm)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · umber"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · copper"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · coral"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · wine"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · indigo"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · ice"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · sage"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · sand"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · rose"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pigment · lilac"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "S"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "M"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "L"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Section"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Funnel Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Funnel Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Anuphan (Thai)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tag"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Label"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Name"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Quote"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Card heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Band heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Page title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Hero"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Designed sections (no page title)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Salon supply band"
+msgstr ""

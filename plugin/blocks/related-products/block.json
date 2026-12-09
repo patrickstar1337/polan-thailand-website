@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/related-products",
+	"title": "Related products",
+	"category": "polan",
+	"icon": "screenoptions",
+	"description": "Other published products in the same category.",
+	"attributes": {
+		"count": {
+			"type": "integer",
+			"default": 4
+		}
+	},
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"render": "file:./render.php"
+}

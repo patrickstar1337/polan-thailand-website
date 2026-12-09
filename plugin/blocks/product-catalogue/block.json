@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/product-catalogue",
+	"title": "Product catalogue",
+	"category": "polan",
+	"icon": "grid-view",
+	"description": "The product list with category tabs, filters, search and sorting. Products come from Products in the admin menu. Put a card inside the block to show it in the grid.",
+	"attributes": {
+		"perPage": {
+			"type": "integer",
+			"default": 11
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"html": false,
+		"multiple": false
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"viewScript": "polan-catalogue",
+	"render": "file:./render.php"
+}

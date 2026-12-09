@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/product-shades",
+	"title": "Product shades",
+	"category": "polan",
+	"icon": "art",
+	"description": "Large colour fields for a product's named shades.",
+	"attributes": {
+		"product": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide"
+		]
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"render": "file:./render.php"
+}

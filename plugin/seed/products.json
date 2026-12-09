@@ -1,0 +1,263 @@
+{
+	"_about": "Starting catalogue for `wp polan seed`. Each product is created once, matched by its key; products that already exist are never changed, so staff edits are safe. Facts come from the approved design and polanx.com. Thai prices and availability are deliberately absent.",
+	"terms": {
+		"type": [
+			{ "slug": "colour", "name": "Colour", "order": 1 },
+			{ "slug": "lightener", "name": "Lightener", "order": 2 },
+			{ "slug": "developer", "name": "Developer", "order": 3 },
+			{ "slug": "care", "name": "Care", "order": 4 },
+			{ "slug": "tools", "name": "Tools", "order": 5 }
+		],
+		"series": [
+			{ "slug": "delicate-tone", "name": "Delicate Tone", "order": 1 },
+			{ "slug": "intense-color", "name": "Intense Color", "order": 2 }
+		],
+		"condition": [
+			{ "slug": "healthy-hair", "name": "Healthy hair", "order": 1 },
+			{ "slug": "resistant-hair", "name": "Resistant hair", "order": 2 },
+			{ "slug": "damaged-hair", "name": "Damaged hair", "order": 3 }
+		],
+		"format": [
+			{ "slug": "cream", "name": "Cream", "order": 1 },
+			{ "slug": "powder", "name": "Powder", "order": 2 },
+			{ "slug": "mousse", "name": "Mousse", "order": 3 },
+			{ "slug": "liquid-and-spray", "name": "Liquid and spray", "order": 4 },
+			{ "slug": "swatch-book", "name": "Swatch book", "order": 5 },
+			{ "slug": "tools", "name": "Tools", "order": 6 }
+		]
+	},
+	"products": [
+		{
+			"key": "dye-delicate",
+			"title": "Delicate Tone hair dye cream",
+			"slug": "delicate-tone-hair-dye-cream",
+			"order": 1,
+			"image": "dye-delicate.jpg",
+			"terms": { "type": ["colour"], "series": ["delicate-tone"], "format": ["cream"] },
+			"meta": { "polan_size": "90 g", "polan_summary": "low-concentration pigment", "polan_short_name": "Delicate Tone" },
+			"excerpt": "Professional hair dye cream with low-concentration pigment, in a 90 g tube.",
+			"content": ["Delicate Tone is one of POLAN’s two hair dye cream series. Its pigment concentration is lower than Intense Color’s.", "Its shades are shown in the Delicate Tone colour swatch book. Mix it with Delicate Tone oxidant cream."]
+		},
+		{
+			"key": "dye-intense",
+			"title": "Intense Color hair dye cream",
+			"slug": "intense-color-hair-dye-cream",
+			"order": 2,
+			"image": "dye-intense.jpg",
+			"terms": { "type": ["colour"], "series": ["intense-color"], "format": ["cream"] },
+			"meta": { "polan_size": "100 g", "polan_summary": "high-concentration pigment", "polan_short_name": "Intense Color" },
+			"excerpt": "Professional hair dye cream with high-concentration pigment, in a 100 g tube, for salon dyeing.",
+			"content": ["Intense Color is one of POLAN’s two hair dye cream series, with a higher pigment concentration than Delicate Tone.", "Its 94 shades are shown in the Intense Color colour swatch book. Mix it with Intense Color oxidant cream."]
+		},
+		{
+			"key": "swatch-delicate",
+			"title": "Delicate Tone colour swatch",
+			"slug": "delicate-tone-colour-swatch",
+			"order": 3,
+			"image": "swatch-delicate.jpg",
+			"terms": { "type": ["colour"], "series": ["delicate-tone"], "format": ["swatch-book"] },
+			"meta": { "polan_summary": "146 shades", "polan_shade_count": 146 },
+			"excerpt": "The swatch book for the Delicate Tone series, with 146 shades.",
+			"content": ["A swatch book for choosing Delicate Tone shades with a client at the colour bar."]
+		},
+		{
+			"key": "swatch-intense",
+			"title": "Intense Color colour swatch",
+			"slug": "intense-color-colour-swatch",
+			"order": 4,
+			"image": "swatch-intense.jpg",
+			"terms": { "type": ["colour"], "series": ["intense-color"], "format": ["swatch-book"] },
+			"meta": { "polan_summary": "94 shades", "polan_shade_count": 94 },
+			"excerpt": "The swatch book for the Intense Color series, with 94 shades.",
+			"content": ["A swatch book for choosing Intense Color shades with a client at the colour bar."]
+		},
+		{
+			"key": "mousse",
+			"title": "Foam hair dye mousse",
+			"slug": "foam-hair-dye-mousse",
+			"order": 5,
+			"image": "mousse-ice-blue.jpg",
+			"terms": { "type": ["colour"], "format": ["mousse"] },
+			"meta": {
+				"polan_size": "250 ml",
+				"polan_summary": "six shades",
+				"polan_shade_count": 6,
+				"polan_shades": [
+					{ "name": "Ice Blue", "color": "#5AC1E0" },
+					{ "name": "Nude Pink", "color": "#EBC1C3" },
+					{ "name": "Yellow", "color": "#FCE86B" },
+					{ "name": "Pink", "color": "#F0BBBB" },
+					{ "name": "Purple", "color": "#7D6EB1" },
+					{ "name": "Milk-tea Brown", "color": "#C8996B" }
+				]
+			},
+			"excerpt": "Six named shades, from soft Nude Pink to Milk-tea Brown, each in its own bottle.",
+			"content": ["POLAN foam hair dye mousse comes in six named shades. Each shade is sold in its own 250 ml bottle."]
+		},
+		{
+			"key": "bleach-orange",
+			"title": "Hair bleaching powder, Orange",
+			"slug": "hair-bleaching-powder-orange",
+			"order": 1,
+			"image": "bleach-orange.jpg",
+			"terms": { "type": ["lightener"], "condition": ["healthy-hair"], "format": ["powder"] },
+			"meta": { "polan_size": "1000 g", "polan_summary": "for healthy hair", "polan_short_name": "Orange", "polan_accent": "#E89A5B" },
+			"excerpt": "Bleaching powder for healthy hair, in a 1000 g pack.",
+			"content": ["The orange pack of POLAN’s three bleaching powders, chosen for healthy hair. The blue pack is for resistant hair and the purple pack for damaged hair."]
+		},
+		{
+			"key": "bleach-blue",
+			"title": "Hair bleaching powder, Blue",
+			"slug": "hair-bleaching-powder-blue",
+			"order": 2,
+			"image": "bleach-blue.jpg",
+			"terms": { "type": ["lightener"], "condition": ["resistant-hair"], "format": ["powder"] },
+			"meta": { "polan_size": "1000 g", "polan_summary": "for resistant hair", "polan_short_name": "Blue", "polan_accent": "#6F8FD0" },
+			"excerpt": "Bleaching powder for resistant hair, in a 1000 g pack.",
+			"content": ["The blue pack of POLAN’s three bleaching powders, chosen for resistant hair. The orange pack is for healthy hair and the purple pack for damaged hair."]
+		},
+		{
+			"key": "bleach-purple",
+			"title": "Hair bleaching powder, Purple",
+			"slug": "hair-bleaching-powder-purple",
+			"order": 3,
+			"image": "bleach-purple.jpg",
+			"terms": { "type": ["lightener"], "condition": ["damaged-hair"], "format": ["powder"] },
+			"meta": { "polan_size": "1000 g", "polan_summary": "for damaged hair", "polan_short_name": "Purple", "polan_accent": "#A58BC9" },
+			"excerpt": "Bleaching powder for damaged hair, in a 1000 g pack.",
+			"content": ["The purple pack of POLAN’s three bleaching powders, chosen for damaged hair. The orange pack is for healthy hair and the blue pack for resistant hair."]
+		},
+		{
+			"key": "oxidant-delicate",
+			"title": "Delicate Tone oxidant cream",
+			"slug": "delicate-tone-oxidant-cream",
+			"order": 1,
+			"image": "oxidant-delicate.jpg",
+			"terms": { "type": ["developer"], "series": ["delicate-tone"], "format": ["cream"] },
+			"meta": { "polan_size": "1000 ml", "polan_summary": "1, 3, 6, 9, 12%", "polan_options": ["1%", "3%", "6%", "9%", "12%"], "polan_short_name": "Delicate Tone" },
+			"excerpt": "Hair oxidant cream for the Delicate Tone series, 1000 ml, in five strengths from 1% to 12%.",
+			"content": ["The developer made for Delicate Tone hair dye cream. It comes in 1%, 3%, 6%, 9% and 12%."]
+		},
+		{
+			"key": "oxidant-intense",
+			"title": "Intense Color oxidant cream",
+			"slug": "intense-color-oxidant-cream",
+			"order": 2,
+			"image": "oxidant-intense.jpg",
+			"terms": { "type": ["developer"], "series": ["intense-color"], "format": ["cream"] },
+			"meta": { "polan_size": "1000 ml", "polan_summary": "1, 3, 6, 9, 12%", "polan_options": ["1%", "3%", "6%", "9%", "12%"], "polan_short_name": "Intense Color" },
+			"excerpt": "Hair oxidant cream for the Intense Color series, 1000 ml, in five strengths from 1% to 12%.",
+			"content": ["The developer made for Intense Color hair dye cream. It comes in 1%, 3%, 6%, 9% and 12%."]
+		},
+		{
+			"key": "serum-anti-breakage",
+			"title": "Anti-breakage repair serum",
+			"slug": "anti-breakage-repair-serum",
+			"order": 1,
+			"image": "serum-anti-breakage.jpg",
+			"terms": { "type": ["care"], "format": ["liquid-and-spray"] },
+			"meta": { "polan_size": "500 ml", "polan_short_name": "Anti-breakage repair serum" },
+			"excerpt": "Repair serum against breakage, 500 ml.",
+			"content": ["A repair serum from POLAN’s care range, in a 500 ml bottle."]
+		},
+		{
+			"key": "mask-collagen",
+			"title": "Collagen silk protein mask",
+			"slug": "collagen-silk-protein-mask",
+			"order": 2,
+			"image": "mask-collagen.jpg",
+			"terms": { "type": ["care"], "format": ["cream"] },
+			"meta": { "polan_size": "500 ml", "polan_short_name": "Collagen silk protein mask" },
+			"excerpt": "Hair mask with collagen and silk protein, 500 ml.",
+			"content": ["A hair mask from POLAN’s care range, in a 500 ml tub."]
+		},
+		{
+			"key": "shampoo-nourishing",
+			"title": "Nourishing & smoothing shampoo",
+			"slug": "nourishing-smoothing-shampoo",
+			"order": 3,
+			"image": "shampoo-nourishing.jpg",
+			"terms": { "type": ["care"], "format": ["liquid-and-spray"] },
+			"meta": { "polan_size": "500 ml" },
+			"excerpt": "Nourishing and smoothing shampoo, 500 ml.",
+			"content": ["A shampoo from POLAN’s care range, in a 500 ml bottle."]
+		},
+		{
+			"key": "shampoo-purple",
+			"title": "Purple colour-locking shampoo",
+			"slug": "purple-colour-locking-shampoo",
+			"order": 4,
+			"image": "shampoo-purple.jpg",
+			"terms": { "type": ["care"], "format": ["liquid-and-spray"] },
+			"meta": { "polan_size": "500 ml" },
+			"excerpt": "Purple shampoo for colour-treated hair, 500 ml.",
+			"content": ["A colour-locking purple shampoo from POLAN’s care range, in a 500 ml bottle."]
+		},
+		{
+			"key": "spray-amino-acid",
+			"title": "Amino acid repair spray",
+			"slug": "amino-acid-repair-spray",
+			"order": 5,
+			"image": "spray-amino-acid.jpg",
+			"terms": { "type": ["care"], "format": ["liquid-and-spray"] },
+			"meta": { "polan_size": "280 ml" },
+			"excerpt": "Amino acid repair spray, 280 ml.",
+			"content": ["A repair spray from POLAN’s care range, in a 280 ml bottle."]
+		},
+		{
+			"key": "spray-scalp-isolation",
+			"title": "Scalp isolation spray",
+			"slug": "scalp-isolation-spray",
+			"order": 6,
+			"image": "spray-scalp-isolation.jpg",
+			"terms": { "type": ["care"], "format": ["liquid-and-spray"] },
+			"meta": { "polan_size": "300 ml", "polan_short_name": "Scalp isolation spray" },
+			"excerpt": "Scalp isolation spray, 300 ml.",
+			"content": ["A scalp spray from POLAN’s care range, in a 300 ml bottle."]
+		},
+		{
+			"key": "lotion-deodorization",
+			"title": "Deodorization hair lotion",
+			"slug": "deodorization-hair-lotion",
+			"order": 7,
+			"image": "lotion-deodorization.jpg",
+			"terms": { "type": ["care"], "format": ["liquid-and-spray"] },
+			"meta": {},
+			"excerpt": "Deodorization hair lotion from the POLAN care range.",
+			"content": ["A hair lotion from POLAN’s care range. Its pack size is still to be added."]
+		},
+		{
+			"key": "tool-dye-brush",
+			"title": "Dye brush",
+			"slug": "dye-brush",
+			"order": 1,
+			"image": "tool-dye-brush.jpg",
+			"terms": { "type": ["tools"], "format": ["tools"] },
+			"meta": {},
+			"excerpt": "A brush for applying hair colour.",
+			"content": ["A POLAN brush for applying colour and lightener."]
+		},
+		{
+			"key": "tool-hair-dryer",
+			"title": "Salon hair dryer",
+			"slug": "salon-hair-dryer",
+			"order": 2,
+			"image": "tool-hair-dryer.jpg",
+			"terms": { "type": ["tools"], "format": ["tools"] },
+			"meta": { "polan_options": ["White", "Black", "Yellow"] },
+			"excerpt": "A POLAN hair dryer for the salon, in white, black and yellow.",
+			"content": ["A POLAN salon hair dryer. It comes in white, black and yellow."]
+		},
+		{
+			"key": "tool-mixing-bowl",
+			"title": "Mixing bowl",
+			"slug": "mixing-bowl",
+			"order": 3,
+			"image": "tool-mixing-bowl.jpg",
+			"terms": { "type": ["tools"], "format": ["tools"] },
+			"meta": {},
+			"excerpt": "A bowl for mixing colour and developer.",
+			"content": ["A POLAN bowl for mixing hair colour with developer."]
+		}
+	]
+}

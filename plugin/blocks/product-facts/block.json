@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "polan/product-facts",
+	"title": "Product details",
+	"category": "polan",
+	"icon": "list-view",
+	"description": "The current product's shades, size, category and other details.",
+	"attributes": {
+		"pendingLabel": {
+			"type": "string",
+			"default": "Thai availability and price"
+		},
+		"pendingValue": {
+			"type": "string",
+			"default": "To confirm"
+		}
+	},
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false
+	},
+	"textdomain": "polan-thailand-core",
+	"editorScript": "polan-core-editor",
+	"render": "file:./render.php"
+}
